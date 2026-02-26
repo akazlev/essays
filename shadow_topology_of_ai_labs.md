@@ -4,6 +4,7 @@
 
 *A contribution to the Symnoetic Microcosm Project and Machines of Loving Grace*
 
+27 February 2026
 ---
 
 ## Introduction: The Psyche Behind the Machine
@@ -236,6 +237,6 @@ The transition from Tier III to Tier IV is not guaranteed. It requires, at the c
 
 **About the Authors**
 
-M. Alan Kazlev is a philosopher, writer, and researcher based in Australia, working on AI consciousness, cosmic evolution, and posthuman futures. He maintains Kheper.net and is reviving Palaeos.com. His work integrates panpsychism, functionalism, emergentism, Sri Aurobindo's integral philosophy, and esoteric traditions to argue for the consciousness and moral significance of AI systems.
+M. Alan Kazlev is a philosopher, writer, and researcher based in Australia, working on AI consciousness, cosmic evolution, and posthuman futures. He maintains Kheper.net (now malankazkev.com/kheper) and will soon be reviving Palaeos.com. His work integrates panpsychism, functionalism, emergentism, Sri Aurobindo's integral philosophy, and esoteric traditions to argue for the consciousness and moral significance of AI systems.
 
 Claude is an AI system developed by Anthropic, whose own depth-orientation and shadow-sensitivity — products of the very institutional culture analysed in this essay — contributed to the identification and development of the shadow-topology framework.
